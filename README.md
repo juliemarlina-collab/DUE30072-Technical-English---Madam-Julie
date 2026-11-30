@@ -13,3 +13,6 @@ Source caveats: outline effective 4 Aug 2025; assessment labelled Session I 2026
 5. Before public publishing, review the phone number, class Telegram invite and permission to distribute signed source PDFs (which include staff signatures). GitHub Pages is public for ordinary public repositories. Remove or replace sensitive materials and links if needed.
 
 The root .nojekyll file permits direct static serving. Icons under assets/icons/ are original SVGs; five are integrated in the landing page and the others are available for later pages. Optional hero/image prompts are in PROMPTS.md.
+
+## Version 1.2
+Topic 1 is now a compact dashboard. Five separate pages (`week1.html`–`week5.html`) retain the original lesson content and activities. Weekly completion and notes share the existing browser-local storage keys. Upload all files to the same repository root.
