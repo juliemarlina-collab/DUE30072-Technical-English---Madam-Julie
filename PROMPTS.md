@@ -45,3 +45,6 @@ Create ONE standalone 1:1 vector-style educational icon on a transparent backgro
 
 ## Installing generated hero
 Upload hero-workplace.webp to assets/. In index.html replace src="assets/hero.svg" with src="assets/hero-workplace.webp" and update the alt text to describe the actual image. Keep hero.svg as a fallback file. All current icons are usable without generation.
+
+## Week 1 visual assets
+Create three consistent flat-vector editorial illustrations, 4:3, cream/mint/butter/charcoal palette, no text or brands: (1) desktop printer with paper, (2) laptop with file upload arrow, (3) handheld ambient temperature/humidity meter with generic display. Use simple shapes and ample padding. Existing original SVG assets work without generation.

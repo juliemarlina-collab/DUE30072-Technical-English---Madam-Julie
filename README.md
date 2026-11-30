@@ -16,3 +16,6 @@ The root .nojekyll file permits direct static serving. Icons under assets/icons/
 
 ## Version 1.2
 Topic 1 is now a compact dashboard. Five separate pages (`week1.html`–`week5.html`) retain the original lesson content and activities. Weekly completion and notes share the existing browser-local storage keys. Upload all files to the same repository root.
+
+## V1.3 Week 1
+Six stage lesson, 180 minutes, printable three-page worksheet and local reflection export. Upload all files including week1.css, week1.js and assets/week1/. CE3 reference PDF informed pedagogy only; it is not included as TE2 course content.
